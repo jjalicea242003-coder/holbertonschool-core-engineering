@@ -1,0 +1,3 @@
+Hola, mundo.
+Estoy aprendiendo Python.
+Este es mi primer archivo de texto.
