@@ -4,6 +4,8 @@
 
 
 def read_file(filename=""):
+    """Una funcion para leer archivos de texto con utf-8"""
+
     with open(filename, "r", encoding="utf-8") as archivo:
         contenido = archivo.read()
 
